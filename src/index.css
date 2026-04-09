@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* ── Base body ── */
+  body {
+    background-color: #0a0a0c;
+    color: #e4e4e7; /* zinc-200 */
+    font-family: "Inter", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* ── Thin scrollbar matching the dark palette ── */
+  ::-webkit-scrollbar        { width: 4px; height: 4px; }
+  ::-webkit-scrollbar-track  { background: #111114; }
+  ::-webkit-scrollbar-thumb  { background: #3a3a44; border-radius: 3px; }
+  ::-webkit-scrollbar-thumb:hover { background: #52525b; }
+}
+
+/* ── Recharts tooltip override — can't reach these with Tailwind ── */
+.recharts-default-tooltip {
+  background: #18181c !important;
+  border: 1px solid #2a2a32 !important;
+  border-radius: 6px !important;
+  color: #e4e4e7 !important;
+  font-size: 0.78rem !important;
+  padding: 0.45rem 0.75rem !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5) !important;
+}
+
+/* ── Native select option background ── */
+select option {
+  background-color: #18181c;
+  color: #e4e4e7;
+}
